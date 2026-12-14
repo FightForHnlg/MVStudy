@@ -13,3 +13,5 @@ python-dotenv>=1.0,<2
 pytest>=8.0,<9
 # 13 号票的本地样例算子 edge/1 需要它；执行期导入，登记与校验不依赖。
 Pillow>=10,<12
+# 30 号票 8 项传统 CV 算子（纯 numpy/Pillow 实现，不依赖 OpenCV）需要它。
+numpy>=1.24,<3
